@@ -1,0 +1,11 @@
+key: value
+name: sanskar
+
+courses:
+  - java
+  - python
+  - c++
+
+info:
+  age: 22
+  city: Badlapur
